@@ -1,3 +1,7 @@
+# mentorship-program
+
+this is my full stack project
+
 # SkillConnect - Mentor-Mentee Platform
 
 A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application that connects mentors (alumni) with mentees (students) for professional development and mentorship.
@@ -5,6 +9,7 @@ A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application that 
 ## 🚀 Quick Start
 
 ### Prerequisites
+
 - Node.js (v14 or higher)
 - MongoDB (local or MongoDB Atlas)
 - npm or yarn
@@ -12,16 +17,18 @@ A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application that 
 ### Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone <repository-url>
    cd my-mern-app
    ```
 
 2. **Install dependencies**
+
    ```bash
    # Install backend dependencies
    npm install
-   
+
    # Install frontend dependencies
    cd client
    npm install
@@ -29,8 +36,9 @@ A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application that 
    ```
 
 3. **Set up environment variables**
-   
+
    Create a `.env` file in the root directory:
+
    ```env
    MONGODB_URL=mongodb://localhost:27017/skillconnect
    JWT_SECRET=your_super_secret_jwt_key_here
@@ -39,6 +47,7 @@ A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application that 
    ```
 
 4. **Start the application**
+
    ```bash
    # Runs both frontend and backend
    npm run dev
@@ -63,12 +72,14 @@ A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application that 
 ## 🛠️ Tech Stack
 
 ### Backend
+
 - **Node.js** + **Express.js** - Server framework
 - **MongoDB** + **Mongoose** - Database and ODM
 - **JWT** - Authentication
 - **bcryptjs** - Password hashing
 
 ### Frontend
+
 - **React.js** - UI library
 - **Redux Toolkit** - State management
 - **Ant Design** - UI components
@@ -78,6 +89,7 @@ A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application that 
 ## 📚 Documentation
 
 For detailed documentation, see [DOCUMENTATION.md](./DOCUMENTATION.md) which includes:
+
 - Complete API documentation
 - Database schemas
 - Installation guide
@@ -88,11 +100,13 @@ For detailed documentation, see [DOCUMENTATION.md](./DOCUMENTATION.md) which inc
 ## 🔑 User Roles
 
 ### Admin
+
 - Approve/reject mentor applications
 - View dashboard statistics
 - Manage users and mentors
 
 ### Mentor (Alumni)
+
 - Apply to become a mentor
 - Manage session requests
 - Post opportunities
@@ -100,6 +114,7 @@ For detailed documentation, see [DOCUMENTATION.md](./DOCUMENTATION.md) which inc
 - Manage profile
 
 ### Mentee (Student)
+
 - Find and connect with mentors
 - Request mentorship sessions
 - Browse opportunities
@@ -141,6 +156,7 @@ npm run build        # Build frontend for production
 ## 🌐 API Endpoints
 
 ### User Routes (`/api/v1/user`)
+
 - `POST /login` - User login
 - `POST /register` - User registration
 - `GET /mentors` - Get all approved mentors
@@ -150,6 +166,7 @@ npm run build        # Build frontend for production
 - And more...
 
 ### Admin Routes (`/api/v1/admin`)
+
 - `GET /getAllUsers` - Get users for approval
 - `PUT /approve-mentor-by-user` - Approve mentor
 - `GET /dashboard-stats` - Dashboard statistics
@@ -159,6 +176,7 @@ See [DOCUMENTATION.md](./DOCUMENTATION.md) for complete API reference.
 ## 🎨 Theme
 
 The application features a modern design with:
+
 - **Primary Colors**: Red (#DC143C), Yellow (#FFB800), Black
 - **Responsive Design**: Mobile-first approach
 - **Interactive Elements**: Smooth animations and hover effects
@@ -187,4 +205,3 @@ The application features a modern design with:
 ---
 
 **Note**: Make sure MongoDB is running before starting the application. For detailed setup instructions and troubleshooting, refer to [DOCUMENTATION.md](./DOCUMENTATION.md).
-
